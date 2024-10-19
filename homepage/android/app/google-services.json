@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1092616411074",
+    "project_id": "healthtracker-94faa",
+    "storage_bucket": "healthtracker-94faa.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1092616411074:android:ff93707c148df222f5285b",
+        "android_client_info": {
+          "package_name": "com.example.homepage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv-HuV8taTqko8rMPi9rtjWm1kP0ClKJc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
